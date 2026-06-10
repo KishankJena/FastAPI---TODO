@@ -1,9 +1,9 @@
-﻿from fastapi import APIRouter, Depends, HTTPException
+﻿from fastapi import Depends, APIRouter, HTTPException
 from fastapi.security import OAuth2PasswordRequestForm
-from app.db import get_db
+from backend.app.db import get_db
 from sqlalchemy.orm import Session
-from app.users import service as user_service
-from app.users.schema import UserCreate
+from backend.app.users import service as user_service
+from backend.app.users.schema import UserCreate
 
 
 router = APIRouter(prefix="/user", tags=["users"])

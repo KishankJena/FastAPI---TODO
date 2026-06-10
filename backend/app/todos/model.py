@@ -2,7 +2,7 @@ from sqlalchemy import Column, DateTime, ForeignKey, Integer, String, Boolean
 from sqlalchemy.orm import relationship
 from datetime import datetime
 
-from app.db import Base
+from backend.app.db import Base
 
 class Todo(Base):
     __tablename__ = "todos"

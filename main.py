@@ -1,9 +1,9 @@
 from fastapi import FastAPI
-from app.todos.router import router as todo_router
-from app.users.router import router as user_router
-from app.db import Base, engine
-from app.todos.model import Todo
-from app.users.model import User
+from backend.app.todos.router import router as todo_router
+from backend.app.users.router import router as user_router
+from backend.app.db import Base, engine
+from backend.app.todos.model import Todo
+from backend.app.users.model import User
 from fastapi.middleware.cors import CORSMiddleware
 
 
