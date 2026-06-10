@@ -1,6 +1,6 @@
 from sqlalchemy import asc, desc
 
-from app.todos.model import Todo
+from backend.app.todos.model import Todo
 
 
 def create(db, todo_data, user_id):

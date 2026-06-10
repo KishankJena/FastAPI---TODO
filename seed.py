@@ -1,9 +1,9 @@
 from faker import Faker
 
-from app.db import SessionLocal
-from app.users.model import User
-from app.todos.model import Todo
-from app.core.security import hash_password
+from backend.app.db import SessionLocal
+from backend.app.users.model import User
+from backend.app.todos.model import Todo
+from backend.app.core.security import hash_password
 
 fake = Faker()
 

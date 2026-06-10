@@ -1,6 +1,6 @@
-﻿from app.core.security import hash_password, create_access_token, verify_password
-from app.users import repository as user_repository
-from app.users.model import User
+﻿from backend.app.core.security import hash_password, create_access_token, verify_password
+from backend.app.users import repository as user_repository
+from backend.app.users.model import User
 
 
 def register_user(db, user_data):

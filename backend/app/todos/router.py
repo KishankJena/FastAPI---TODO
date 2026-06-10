@@ -1,11 +1,11 @@
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
 
-from app.core.auth import get_current_user
-from app.db import get_db
-from app.todos.model import Todo
-from app.todos.schema import TodoCreate, TodoResponse
-from app.todos import service as todos_service
+from backend.app.core.auth import get_current_user
+from backend.app.db import get_db
+from backend.app.todos.model import Todo
+from backend.app.todos.schema import TodoCreate, TodoResponse
+from backend.app.todos import service as todos_service
 
 router = APIRouter(prefix="/todos", tags=["todos"])
 
